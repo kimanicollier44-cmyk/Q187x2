@@ -1,0 +1,1 @@
+Q187x2 by Darion Kellar: one engine, extending Quantum187 to 374 divisions, 87 live quantum repos merged plus 287 new quantum repos to create, O(1) routing by name, SIx Core with 14 HOLD gates and Gemini Argon 4 DECIDER, tighten-only. Pure Python stdlib, offline, deterministic, with a sha256 cycle receipt. Simulation only, no live quantum hardware.
