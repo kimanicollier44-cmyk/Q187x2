@@ -441,6 +441,8 @@ literally 0.00 ms).
 
 ### `main.py` — the whole engine (1,467 lines)
 
+![main.py](https://raw.githubusercontent.com/kimanicollier44-cmyk/Q187x2/main/assets/scripts/script-main.png)
+
 The single runtime file. Top to bottom it contains:
 
 - **Constants and lanes** — project name, owner, source account, the 14
@@ -513,6 +515,8 @@ flowchart TD
 
 ### `tests/test_main.py` — pytest suite (610 lines, 48 tests)
 
+![tests/test_main.py](https://raw.githubusercontent.com/kimanicollier44-cmyk/Q187x2/main/assets/scripts/script-tests.png)
+
 The test suite pins the contract the README claims. It embeds the full
 expected name list for all 374 divisions (`EXPECTED_ALL`, with merged =
 first 87 and planned = the rest) and tests, in order: registry counts
@@ -552,6 +556,8 @@ flowchart LR
 
 ### `conftest.py` — pytest bootstrap (4 lines)
 
+![conftest.py](https://raw.githubusercontent.com/kimanicollier44-cmyk/Q187x2/main/assets/scripts/script-conftest.png)
+
 Four lines that make the test suite work from any working directory:
 it inserts the repo root (the directory containing `conftest.py`) at
 the front of `sys.path`, so `import main` inside the tests always finds
@@ -565,6 +571,8 @@ flowchart LR
 ```
 
 ### `make_cover.py` — PIL cover generator (122 lines)
+
+![make_cover.py](https://raw.githubusercontent.com/kimanicollier44-cmyk/Q187x2/main/assets/scripts/script-make-cover.png)
 
 Regenerates `assets/cover.png` at exactly 2736×912, in Darion's house
 style, deterministically (fixed seed 20261127 — same image every run).
@@ -588,6 +596,8 @@ flowchart LR
 ```
 
 ### `Dockerfile` — container build (5 lines)
+
+![Dockerfile](https://raw.githubusercontent.com/kimanicollier44-cmyk/Q187x2/main/assets/scripts/script-dockerfile.png)
 
 Five lines: start from `python:3.12-slim`, set `/app` as the working
 directory, copy in `main.py`, `README.md` and `ABOUT.txt`, and run the
